@@ -18,18 +18,20 @@
 
 예시)
 
-![image](https://github.com/user-attachments/assets/118e3db4-b3dd-4ec4-9418-8756b375f81b)
-
 > 스타듀밸리
 
-![image](https://github.com/user-attachments/assets/45497777-9e52-43f8-adb0-32db42ea00a9)
+![image](https://github.com/user-attachments/assets/118e3db4-b3dd-4ec4-9418-8756b375f81b)
 
 > 농장이야기
 
+![image](https://github.com/user-attachments/assets/45497777-9e52-43f8-adb0-32db42ea00a9)
+
+
+> 룬팩토리
 
 ![image](https://github.com/user-attachments/assets/2ae45da3-8d62-49a7-9ee5-59c3c7490808)
 
-> 룬팩토리
+
 
 ---
 
