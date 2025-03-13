@@ -6,6 +6,7 @@
 | `CharacterController2D` | 2D 환경에서 플레이어 이동 처리 |
 | `Rigidbody2D` | 물리 기반 이동 (이동 및 충돌) |
 | `Input.GetAxisRaw("Horizontal")` | 키보드 입력 처리 (좌우 이동) |
+| `Input.GetAxisRaw("Vertical")` | 키보드 입력 처리 (좌우 이동) |
 | `OnTriggerEnter2D(Collider2D collision)` | 플레이어와 오브젝트 간 상호작용 |
 | `Animator` | 플레이어 애니메이션 (걷기, 농사짓기) |
 
