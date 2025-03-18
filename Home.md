@@ -10,7 +10,7 @@
 
 [0주차 참고할 만한 Unity 키워드 및 함수](https://github.com/csh6779/FMSG/wiki/0%EC%A3%BC%EC%B0%A8-%EC%B0%B8%EA%B3%A0%ED%95%A0%EB%A7%8C%ED%95%9C-CS-%ED%82%A4%EC%9B%8C%EB%93%9C)
 
-[1주차 플레이어 설정 및 애니메이션](https://github.com/csh6779/FMSG/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4-%EA%B8%B0%EB%B3%B8-%EC%84%A4%EC%A0%95)
+[1주차 플레이어 설정 및 애니메이션](https://github.com/csh6779/FMSG/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4-%EC%84%A4%EC%A0%95-%EB%B0%8F-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98)
 
 [2주차 타일맵과 충돌감지](https://github.com/csh6779/FMSG/wiki/2%EC%A3%BC%EC%B0%A8)
 
