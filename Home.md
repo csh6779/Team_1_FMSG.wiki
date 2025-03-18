@@ -12,7 +12,7 @@
 
 [1주차 플레이어 설정 및 애니메이션](https://github.com/csh6779/FMSG/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4-%EA%B8%B0%EB%B3%B8-%EC%84%A4%EC%A0%95)
 
-[2주차 타일맵 및 충돌감지](https://github.com/csh6779/FMSG/wiki/2%EC%A3%BC%EC%B0%A8)
+[2주차 타일맵과 충돌감지](https://github.com/csh6779/FMSG/wiki/2%EC%A3%BC%EC%B0%A8)
 
 ---
 
