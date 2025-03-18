@@ -71,6 +71,12 @@ Unity 엔진을 사용하여 게임을 만드는 프로젝트입니다.
 ![image](https://github.com/user-attachments/assets/2ae45da3-8d62-49a7-9ee5-59c3c7490808)
 
 
-
 ---
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5fa7fd31-3b97-4de6-9ce9-52255205d891" width="45%">
+  <img src="https://github.com/user-attachments/assets/2e71ae14-1679-468d-bd3a-6b35bafe3b8c" width="45%">
+  <img src="https://github.com/user-attachments/assets/900d29d2-432d-4792-ab73-cb65fa31f05d" width="45%">
+  <img src="https://github.com/user-attachments/assets/5e35266a-bf2b-4178-b469-72348357d0d3" width="45%">
+
+</p>
 
