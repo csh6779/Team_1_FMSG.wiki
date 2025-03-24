@@ -74,7 +74,6 @@
 ---
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5fa7fd31-3b97-4de6-9ce9-52255205d891" width="45%">
-  <img src="https://github.com/user-attachments/assets/5e35266a-bf2b-4178-b469-72348357d0d3" width="45%">
   <img src="https://github.com/user-attachments/assets/1332b5ef-2ac7-402c-b706-90472dcc3015" width="45%">
 
 </p>
