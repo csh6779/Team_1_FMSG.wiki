@@ -1,8 +1,8 @@
 # Unity(C#) Farm Management Simulation Game (FMSG) 
 
-조장 : [조상현](https://github.com/csh6779)
+조장 : [조상현](https://github.com/csh6779)(메인 구현)
 
-조원 : [이일호](https://github.com/KimIl0207), [신승준](https://github.com/SSJ0427/)
+조원 : [이일호](https://github.com/KimIl0207)(디테일 구현), [신승준](https://github.com/SSJ0427/)(상호작용 구현)
 
 ---
 
