@@ -14,7 +14,7 @@
 
 [2주차 타일맵과 충돌감지](https://github.com/csh6779/FMSG/wiki/2%EC%A3%BC%EC%B0%A8-%ED%83%80%EC%9D%BC%EB%A7%B5%EA%B3%BC-%EC%B6%A9%EB%8F%8C%EC%A0%9C%EC%96%B4), [카메라 및 상호작용](https://github.com/csh6779/Team_1_FMSG/wiki/2%EC%A3%BC%EC%B0%A8(2)-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EB%B0%8F-%EC%83%81%ED%98%B8%EC%9E%91%EC%9A%A9)
 
-[3주차 추가 상호작용 및 낮과 밤](https://github.com/csh6779/Team_1_FMSG/wiki/3%EC%A3%BC%EC%B0%A8)
+[3주차 추가 상호작용 및 낮과 밤](https://github.com/csh6779/Team_1_FMSG/wiki/3%EC%A3%BC%EC%B0%A8-%EC%B6%94%EA%B0%80-%EC%83%81%ED%98%B8%EC%9E%91%EC%9A%A9-%EB%B0%8F-%EB%82%AE%EA%B3%BC-%EB%B0%A4)
 
 ---
 
