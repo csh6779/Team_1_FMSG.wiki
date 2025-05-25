@@ -68,9 +68,9 @@
 
 ![image](https://github.com/user-attachments/assets/118e3db4-b3dd-4ec4-9418-8756b375f81b)
 
-> 농장이야기
+> Forager
 
-![image](https://github.com/user-attachments/assets/45497777-9e52-43f8-adb0-32db42ea00a9)
+![image](https://github.com/user-attachments/assets/e4140275-24de-4d34-ae28-4167ea59f738)
 
 
 > 룬팩토리
