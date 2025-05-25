@@ -21,7 +21,7 @@
 
 [5주차 잠자기](https://github.com/csh6779/Team_1_FMSG/wiki/5%EC%A3%BC%EC%B0%A8-%EC%9E%A0%EC%9E%90%EA%B8%B0)
 
-[6주차]()
+[6주차 도구](https://github.com/csh6779/Team_1_FMSG/wiki/6%EC%A3%BC%EC%B0%A8-%EB%8F%84%EA%B5%AC)
 
 ---
 
